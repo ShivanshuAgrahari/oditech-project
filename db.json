@@ -1,0 +1,96 @@
+{
+  "services": [
+    {
+      "id": "1",
+      "title": "AI Strategy",
+      "description": "Roadmaps for AI adoption.",
+      "iconUrl": "/icons/ai.svg"
+    },
+    {
+      "id": "2",
+      "title": "Cloud Modernization",
+      "description": "Migrate and optimize workloads.",
+      "iconUrl": "/icons/cloud.svg"
+    },
+    {
+      "id": "3",
+      "title": "Web Engineering",
+      "description": "Modern SPAs and PWAs.",
+      "iconUrl": "/icons/web.svg"
+    },
+    {
+      "id": "4",
+      "title": "Mobile Development",
+      "description": "iOS and Android apps with native performance.",
+      "iconUrl": "/icons/mobile.svg"
+    },
+    {
+      "id": "5",
+      "title": "Data Engineering",
+      "description": "Pipelines, warehousing, and analytics.",
+      "iconUrl": "/icons/data.svg"
+    },
+    {
+      "id": "6",
+      "title": "DevOps & SRE",
+      "description": "CI/CD, observability, and reliability.",
+      "iconUrl": "/icons/devops.svg"
+    },
+    {
+      "id": "7",
+      "title": "UX/UI Design",
+      "description": "Research, design systems, and prototyping.",
+      "iconUrl": "/icons/ux.svg"
+    },
+    {
+      "id": "8",
+      "title": "Security & Compliance",
+      "description": "AppSec, audits, and regulatory readiness.",
+      "iconUrl": "/icons/security.svg"
+    },
+    {
+      "id": "9",
+      "title": "Performance Tuning",
+      "description": "Web vitals, profiling, and caching.",
+      "iconUrl": "/icons/perf.svg"
+    },
+    {
+      "id": "10",
+      "title": "GenAI Integrations",
+      "description": "Chat, RAG, agents, and embeddings.",
+      "iconUrl": "/icons/genai.svg"
+    },
+    {
+      "id": "11",
+      "title": "QA Automation",
+      "description": "E2E, contract, and visual testing.",
+      "iconUrl": "/icons/qa.svg"
+    }
+  ],
+  "messages": [
+    {
+      "id": "b824",
+      "name": "Shivanshu",
+      "email": "shivanshu@gmail.com",
+      "message": "Test message",
+      "read": true,
+      "createdAt": "2025-10-30T15:56:34.285Z"
+    },
+    {
+      "id": "7b32",
+      "name": "Madhusmita",
+      "email": "madhusmita@gmail.com",
+      "message": "Test message 2",
+      "read": true,
+      "createdAt": "2025-10-30T16:27:46.973Z"
+    },
+    {
+      "id": "33c6",
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "message": "This is a survey. message for testing.",
+      "read": true,
+      "createdAt": "2025-10-30T16:52:14.589Z"
+    }
+  ]
+}
